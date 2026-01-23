@@ -1,0 +1,5 @@
+{
+	"name": "Four",
+	"image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+	"postAttachCommand": "echo FOUR"
+}
